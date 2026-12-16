@@ -1,0 +1,44 @@
+{
+  "_comment": "拾光 · 配置模板。复制为 tools/config.json 或 ~/.config/shiguang/config.json 后按需修改；也可以完全不用配置文件（此时按子目录自动分相册）。",
+
+  "sources": ["photos"],
+  "maxdepth": null,
+  "ext": [],
+
+  "albums": [
+    {
+      "id": "featured",
+      "prefixes": [""],
+      "title": "精选 · 散片",
+      "short": "精选"
+    },
+    {
+      "id": "travel",
+      "prefixes": ["旅行", "trip"],
+      "title": "旅行记录",
+      "short": "旅行"
+    },
+    {
+      "id": "family",
+      "prefixes": ["家庭", "family"],
+      "title": "家庭日常",
+      "short": "家庭"
+    },
+    {
+      "id": "street",
+      "prefixes": ["扫街", "street"],
+      "title": "街头随拍",
+      "short": "扫街"
+    },
+    {
+      "id": "ai",
+      "prefixes": ["ai", "generated"],
+      "title": "AI 创作",
+      "short": "AI"
+    }
+  ],
+
+  "primaryAlbum": "featured",
+  "fallbackAlbum": "featured",
+  "monthFallback": {}
+}
